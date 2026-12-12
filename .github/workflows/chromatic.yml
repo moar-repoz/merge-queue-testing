@@ -1,6 +1,7 @@
 name: "Chromatic"
 
-on: push
+on: 
+push:
 merge_group:
 
 jobs:
