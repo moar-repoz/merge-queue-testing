@@ -1,6 +1,6 @@
 name: "Chromatic"
 
-on: 
+on:
 push:
 merge_group:
 
@@ -24,4 +24,4 @@ jobs:
         with:
           # ⚠️ Make sure to configure a `CHROMATIC_PROJECT_TOKEN` repository secret
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
-                    exitZeroOnChanges: false # 👈 Fail the merge queue check if unaccepted changes are found
+          exitZeroOnChanges: false # 👈 Fail the merge queue check if unaccepted changes are found
